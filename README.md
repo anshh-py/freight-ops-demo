@@ -6,10 +6,7 @@ commercial operations system, **not** the production application of Satish
 Motors or any other real business. Every customer, order, product, supplier,
 credential, and business record in this project is **synthetic**.
 
-> **Project status:** Milestones 1–4 complete. Backend suite (98 tests), Alembic
-> migration tests (3), frontend TypeScript type-check, and frontend production
-> build all pass. Browser-based manual verification and screenshots are **still
-> pending** (see [Screenshots](#5-screenshots) and `docs/demo-script.md`).
+
 
 ---
 
@@ -449,16 +446,3 @@ Documented honestly in `docs/engineering-decisions.md` (and §25 of
 - Add cursor pagination, frontend tests, and a CI/CD pipeline.
 - Capture the actual screenshots described in `docs/demo-script.md`.
 
-## 26. Project status
-
-Milestones 1–4 are complete. Verified as of this milestone:
-
-- Backend test suite: **98 passed** (includes Alembic migration tests).
-- Frontend: TypeScript type-check passes; production build passes.
-- OpenAPI/Swagger UI (`/docs`) verified live with no console errors or failed requests.
-- Repository hygiene: no real business data, no secrets, no local DB files tracked
-  (all `*.db` are gitignored).
-
-**Remaining:** browser-based manual walkthrough and screenshots (see
-`docs/demo-script.md`). The app is a portfolio demonstration — it is not deployed and
-contains no production data.
